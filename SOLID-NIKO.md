@@ -10,7 +10,7 @@ Ponašanje profila ostaje isto: student može izraditi, pregledati i urediti pro
 
 - **S – Single Responsibility:** profile-view.js upravlja prikazom, profile-validation.js provjerava unos, a profile-repository.js čita i sprema profil. Svaki dio ima jednu glavnu odgovornost.
 - **O – Open/Closed:** createProfileValidator prima popis pravila. Novo pravilo, primjerice ograničenje duljine imena, može se dodati u popis bez promjene načina rada validatora.
-- **L – Liskov Substitution:** repozitorij koristi ugovor Web Storage (getItem i setItem). localStorage se može zamijeniti s sessionStorage jer oba nude ta ista ponašanja; ostatak profila ne mora znati koji je spremnik korišten.
+- **L – Liskov Substitution:** profil s dodatnim neobaveznim poljem (npr. bojom avatara) može se koristiti svugdje gdje se očekuje osnovni profil. Repozitorij ga sprema i vraća bez gubitka dodatnih polja, a prikaz koristi samo obavezna polja imena, e-maila i studija; zato dodatno polje ne mijenja očekivano ponašanje osnovnog profila.
 - **I – Interface Segregation:** kontroler koristi samo male profile API-je: prikaz za unos i poruke, validator s validate, te repozitorij s load i save. Ne ovisi o općem objektu za sve stranice aplikacije.
 - **D – Dependency Inversion:** kontroler prima prikaz, validator i repozitorij kroz parametre. Ne dohvaća sam DOM niti izravno koristi localStorage; app.js povezuje konkretne dijelove.
 
