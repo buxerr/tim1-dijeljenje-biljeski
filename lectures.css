@@ -1,20 +1,12 @@
 /* Dopune stila za stranicu predavanja (KAN-12). Osnovni stil dolazi iz styles.css. */
 
+/* Osnovni izgled polja (veličina, obrub, font, fokus) dolazi iz styles.css;
+   ovdje je samo dopuna: vlastita strelica padajućeg izbornika. */
 select {
-  width: 100%;
-  height: 48px;
-  padding: 0 38px 0 14px;
-  border: 1px solid #dce4df;
-  border-radius: 9px;
-  outline: none;
-  color: var(--ink);
-  font: 14px 'DM Sans', sans-serif;
+  padding-right: 38px;
   appearance: none;
   background: #fff url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%2375817c' stroke-width='1.6' d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E") no-repeat right 14px center;
-  transition: border-color .15s, box-shadow .15s;
 }
-
-select:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(38,121,110,.12); }
 
 .form-message.is-success { color: var(--green-dark); }
 
