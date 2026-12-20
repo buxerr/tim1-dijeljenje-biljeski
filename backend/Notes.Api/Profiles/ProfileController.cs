@@ -4,6 +4,8 @@ namespace Notes.Api.Profiles;
 
 [ApiController]
 [Route("api/profile")]
+// Profile responses carry personal data (name, e-mail), so browsers and proxies must not store them.
+[ResponseCache(NoStore = true)]
 public sealed class ProfileController(ProfileFacade profileFacade) : ControllerBase
 {
     [HttpGet]
