@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 20 Dec 2026 13:11:05",
-	"created": "2026-12-20T13:11:05.652674674Z",
+	"@generated": "Sun, 20 Dec 2026 13:29:50",
+	"created": "2026-12-20T13:29:50.168801678Z",
 	"insights":[
 		{
 			"level": "Info",
@@ -10,7 +10,7 @@
 			"site": "http://host.docker.internal:18084",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "61"
+			"statistic": "57"
 		},
 		{
 			"level": "Info",
@@ -26,7 +26,7 @@
 			"site": "http://host.docker.internal:18084",
 			"key": "insight.code.4xx",
 			"description": "Percentage of responses with status code 4xx",
-			"statistic": "35"
+			"statistic": "39"
 		},
 		{
 			"level": "Info",
@@ -34,7 +34,15 @@
 			"site": "http://host.docker.internal:18084",
 			"key": "insight.endpoint.ctype.application/json",
 			"description": "Percentage of endpoints with content type application/json",
-			"statistic": "38"
+			"statistic": "36"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:18084",
+			"key": "insight.endpoint.ctype.application/problem+json",
+			"description": "Percentage of endpoints with content type application/problem+json",
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -82,7 +90,7 @@
 			"site": "http://host.docker.internal:18084",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "4"
+			"statistic": "3"
 		}
 	],
 	"site":[ 
@@ -103,7 +111,7 @@
 					"desc": "<p>A Content-Type of text/html was returned by the server.</p><p>This is not one of the types expected to be returned by an API.</p><p>Raised by the 'Alert on Unexpected Content Types' script</p>",
 					"instances":[ 
 						{
-							"id": "9",
+							"id": "17",
 							"uri": "http://host.docker.internal:18084",
 							"nodeName": "http:\/\/host.docker.internal:18084",
 							"method": "GET",
@@ -113,7 +121,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "432",
+							"id": "492",
 							"uri": "http://host.docker.internal:18084/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/",
 							"method": "GET",
@@ -123,9 +131,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2",
-							"uri": "http://host.docker.internal:18084/930003444087317699",
-							"nodeName": "http:\/\/host.docker.internal:18084\/930003444087317699",
+							"id": "10",
+							"uri": "http://host.docker.internal:18084/209323251144648098",
+							"nodeName": "http:\/\/host.docker.internal:18084\/209323251144648098",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -133,7 +141,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "10",
+							"id": "18",
 							"uri": "http://host.docker.internal:18084/api",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api",
 							"method": "GET",
@@ -143,7 +151,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "13",
+							"id": "23",
 							"uri": "http://host.docker.internal:18084/openapi",
 							"nodeName": "http:\/\/host.docker.internal:18084\/openapi",
 							"method": "GET",
@@ -153,7 +161,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "298",
+							"id": "359",
 							"uri": "http://host.docker.internal:18084/computeMetadata/v1/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/computeMetadata\/v1\/ ()({name})",
 							"method": "POST",
@@ -163,7 +171,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "292",
+							"id": "353",
 							"uri": "http://host.docker.internal:18084/latest/meta-data/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/latest\/meta-data\/ ()({name})",
 							"method": "POST",
@@ -173,7 +181,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "322",
+							"id": "383",
 							"uri": "http://host.docker.internal:18084/metadata/instance",
 							"nodeName": "http:\/\/host.docker.internal:18084\/metadata\/instance ()({name})",
 							"method": "POST",
@@ -183,7 +191,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "324",
+							"id": "385",
 							"uri": "http://host.docker.internal:18084/metadata/v1",
 							"nodeName": "http:\/\/host.docker.internal:18084\/metadata\/v1 ()({name})",
 							"method": "POST",
@@ -193,7 +201,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "305",
+							"id": "365",
 							"uri": "http://host.docker.internal:18084/opc/v1/instance/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/opc\/v1\/instance\/ ()({name})",
 							"method": "POST",
@@ -203,7 +211,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "311",
+							"id": "372",
 							"uri": "http://host.docker.internal:18084/opc/v2/instance/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/opc\/v2\/instance\/ ()({name})",
 							"method": "POST",
@@ -213,7 +221,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "327",
+							"id": "388",
 							"uri": "http://host.docker.internal:18084/openstack/latest/meta_data.json",
 							"nodeName": "http:\/\/host.docker.internal:18084\/openstack\/latest\/meta_data.json ()({name})",
 							"method": "POST",
@@ -243,9 +251,9 @@
 					"desc": "<p>A response code of 404 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
 					"instances":[ 
 						{
-							"id": "1",
-							"uri": "http://host.docker.internal:18084/930003444087317699",
-							"nodeName": "http:\/\/host.docker.internal:18084\/930003444087317699",
+							"id": "9",
+							"uri": "http://host.docker.internal:18084/209323251144648098",
+							"nodeName": "http:\/\/host.docker.internal:18084\/209323251144648098",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -253,7 +261,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "433",
+							"id": "494",
 							"uri": "http://host.docker.internal:18084/api/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/",
 							"method": "GET",
@@ -263,9 +271,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "3",
-							"uri": "http://host.docker.internal:18084/api/4194323853178970771",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/4194323853178970771",
+							"id": "11",
+							"uri": "http://host.docker.internal:18084/api/2889622189330186615",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/2889622189330186615",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -273,9 +281,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "5",
-							"uri": "http://host.docker.internal:18084/api/courses/10/5170024116423848748",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/5170024116423848748",
+							"id": "7",
+							"uri": "http://host.docker.internal:18084/api/courses/10",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -283,7 +291,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "524",
+							"id": "13",
+							"uri": "http://host.docker.internal:18084/api/courses/10/4776500305837561694",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/4776500305837561694",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "584",
 							"uri": "http://host.docker.internal:18084/api/courses/10/actuator/health",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/actuator\/health",
 							"method": "GET",
@@ -293,9 +311,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "4",
-							"uri": "http://host.docker.internal:18084/api/courses/6596070386483019463",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/6596070386483019463",
+							"id": "2",
+							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -303,7 +321,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "0",
+							"id": "12",
+							"uri": "http://host.docker.internal:18084/api/courses/4538076941949294528",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/4538076941949294528",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8",
 							"uri": "http://host.docker.internal:18084/api/courses/search?query=ZAP&by=by",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/search (by,query)",
 							"method": "GET",
@@ -313,7 +341,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "435",
+							"id": "496",
 							"uri": "http://host.docker.internal:18084/api/courses/search/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/search\/",
 							"method": "GET",
@@ -323,7 +351,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "11",
+							"id": "19",
 							"uri": "http://host.docker.internal:18084/api/lectures",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures",
 							"method": "GET",
@@ -333,7 +361,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "436",
+							"id": "497",
 							"uri": "http://host.docker.internal:18084/api/lectures/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/",
 							"method": "GET",
@@ -343,9 +371,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "7",
-							"uri": "http://host.docker.internal:18084/api/lectures/10/5077600423552006469",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/5077600423552006469",
+							"id": "4",
+							"uri": "http://host.docker.internal:18084/api/lectures/10",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -353,9 +381,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "6",
-							"uri": "http://host.docker.internal:18084/api/lectures/5848169024800110257",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/5848169024800110257",
+							"id": "15",
+							"uri": "http://host.docker.internal:18084/api/lectures/10/568433803037126800",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/568433803037126800",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -363,7 +391,37 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "438",
+							"id": "5",
+							"uri": "http://host.docker.internal:18084/api/lectures/10/notes",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/notes",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "14",
+							"uri": "http://host.docker.internal:18084/api/lectures/3377694651230797660",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/3377694651230797660",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "http://host.docker.internal:18084/api/profile",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/profile",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "499",
 							"uri": "http://host.docker.internal:18084/openapi/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/openapi\/",
 							"method": "GET",
@@ -373,9 +431,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "8",
-							"uri": "http://host.docker.internal:18084/openapi/6634277299999814766",
-							"nodeName": "http:\/\/host.docker.internal:18084\/openapi\/6634277299999814766",
+							"id": "16",
+							"uri": "http://host.docker.internal:18084/openapi/8336642519262721055",
+							"nodeName": "http:\/\/host.docker.internal:18084\/openapi\/8336642519262721055",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -383,7 +441,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "43",
+							"id": "81",
 							"uri": "http://host.docker.internal:18084/api/courses",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses ()({name,code})",
 							"method": "POST",
@@ -393,7 +451,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "406",
+							"id": "467",
 							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures ()({name})",
 							"method": "POST",
@@ -403,7 +461,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "427",
+							"id": "3",
+							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures ()({name})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "488",
 							"uri": "http://host.docker.internal:18084/api/lectures/10/notes",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/notes ()({title,content})",
 							"method": "POST",
@@ -413,77 +481,87 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "297",
+							"id": "6",
+							"uri": "http://host.docker.internal:18084/api/lectures/10/notes",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/notes ()({title,content})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "358",
 							"uri": "http://host.docker.internal:18084/computeMetadata/v1/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/computeMetadata\/v1\/ ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "291",
+							"id": "352",
 							"uri": "http://host.docker.internal:18084/latest/meta-data/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/latest\/meta-data\/ ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "321",
+							"id": "382",
 							"uri": "http://host.docker.internal:18084/metadata/instance",
 							"nodeName": "http:\/\/host.docker.internal:18084\/metadata\/instance ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "323",
+							"id": "384",
 							"uri": "http://host.docker.internal:18084/metadata/v1",
 							"nodeName": "http:\/\/host.docker.internal:18084\/metadata\/v1 ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "304",
+							"id": "364",
 							"uri": "http://host.docker.internal:18084/opc/v1/instance/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/opc\/v1\/instance\/ ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "310",
+							"id": "371",
 							"uri": "http://host.docker.internal:18084/opc/v2/instance/",
 							"nodeName": "http:\/\/host.docker.internal:18084\/opc\/v2\/instance\/ ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "326",
+							"id": "387",
 							"uri": "http://host.docker.internal:18084/openstack/latest/meta_data.json",
 							"nodeName": "http:\/\/host.docker.internal:18084\/openstack\/latest\/meta_data.json ()({name})",
 							"method": "POST",
 							"param": "",
 							"attack": "",
-							"evidence": "404",
+							"evidence": "421",
 							"otherinfo": ""
 						},
 						{
-							"id": "33",
+							"id": "56",
 							"uri": "http://host.docker.internal:18084/api/profile",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/profile ()({fullName,email,studyProgram})",
 							"method": "PUT",
@@ -493,7 +571,7 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "25",
+					"count": "32",
 					"systemic": false,
 					"solution": "",
 					"otherinfo": "",
@@ -501,56 +579,6 @@
 					"cweid": "388",
 					"wascid": "20",
 					"sourceid": "21"
-				},
-				{
-					"pluginid": "10027",
-					"alertRef": "10027",
-					"alert": "Information Disclosure - Suspicious Comments",
-					"name": "Information Disclosure - Suspicious Comments",
-					"riskcode": "0",
-					"confidence": "2",
-					"riskdesc": "Informational (Medium)",
-					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
-					"instances":[ 
-						{
-							"id": "92",
-							"uri": "http://host.docker.internal:18084/api/courses",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": ":\"\\\"/><xsl:value-of select=\\\"system-property('",
-							"otherinfo": "The following pattern was used: \\bSELECT\\b and was detected in likely comment: \"<!--\",\"code\":\"JOHN DOE\"},{\"id\":334,\"name\":\"\\\"/><xsl:value-of select=\\\"system-property('xsl:vendor')\\\"/><!--\",\"code\":\"JOHN DOE\"},\", see evidence field for the suspicious comment/snippet."
-						},
-						{
-							"id": "75",
-							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "ame\":\"<xsl:value-of select=\\\"system-property('",
-							"otherinfo": "The following pattern was used: \\bSELECT\\b and was detected 2 times, the first in likely comment: \"<!--\"},{\"id\":65,\"courseId\":10,\"name\":\"]]>\"},{\"id\":66,\"courseId\":10,\"name\":\"zj 9593*8794 zj\"},{\"id\":67,\"courseId\":10,\"name\":\"zj{2\", see evidence field for the suspicious comment/snippet."
-						},
-						{
-							"id": "95",
-							"uri": "http://host.docker.internal:18084/api/lectures/10/notes",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/notes",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "tle\":\"<xsl:value-of select=\\\"system-property('",
-							"otherinfo": "The following pattern was used: \\bSELECT\\b and was detected 2 times, the first in likely comment: \"<!--\",\"content\":\"Zaproxy alias impedit expedita quisquam pariatur exercitationem. Nemo rerum eveniet dolores rem quia dignissimo\", see evidence field for the suspicious comment/snippet."
-						}
-					],
-					"count": "3",
-					"systemic": false,
-					"solution": "<p>Remove all comments that return information that may help an attacker and fix any underlying problems they refer to.</p>",
-					"otherinfo": "<p>The following pattern was used: \\bSELECT\\b and was detected in likely comment: \"<!--\",\"code\":\"JOHN DOE\"},{\"id\":334,\"name\":\"\\\"/><xsl:value-of select=\\\"system-property('xsl:vendor')\\\"/><!--\",\"code\":\"JOHN DOE\"},\", see evidence field for the suspicious comment/snippet.</p>",
-					"reference": "",
-					"cweid": "615",
-					"wascid": "13",
-					"sourceid": "17"
 				},
 				{
 					"pluginid": "10049",
@@ -563,7 +591,17 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "80",
+							"id": "225",
+							"uri": "http://host.docker.internal:18084/api/courses/search?query=ZAP&by=by",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/search (by,query)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "232",
 							"uri": "http://host.docker.internal:18084/api/profile",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/profile",
 							"method": "GET",
@@ -573,7 +611,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "85",
+							"id": "231",
 							"uri": "http://host.docker.internal:18084/api/courses",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses ()({name,code})",
 							"method": "POST",
@@ -583,27 +621,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "79",
-							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures ()({name})",
-							"method": "POST",
-							"param": "",
-							"attack": "",
-							"evidence": "201",
-							"otherinfo": ""
-						},
-						{
-							"id": "84",
-							"uri": "http://host.docker.internal:18084/api/lectures/10/notes",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10\/notes ()({title,content})",
-							"method": "POST",
-							"param": "",
-							"attack": "",
-							"evidence": "201",
-							"otherinfo": ""
-						},
-						{
-							"id": "82",
+							"id": "233",
 							"uri": "http://host.docker.internal:18084/api/profile",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/profile ()({fullName,email,studyProgram})",
 							"method": "PUT",
@@ -613,14 +631,14 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "5",
-					"systemic": true,
+					"count": "4",
+					"systemic": false,
 					"solution": "<p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable (\"GET\", \"HEAD\", and \"POST\" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The \"no-store\" cache directive must not appear in the request or response header fields</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"private\" response directive must not appear in the response</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"Authorization\" header field must not appear in the request, unless the response explicitly allows it (using one of the \"must-revalidate\", \"public\", or \"s-maxage\" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an \"Expires\" header field</p><p>It must contain a \"max-age\" response directive</p><p>For \"shared\" caches such as \"proxy\" caches, it must contain a \"s-maxage\" response directive</p><p>It must contain a \"Cache Control Extension\" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).</p>",
 					"otherinfo": "",
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "5"
+					"sourceid": "20"
 				},
 				{
 					"pluginid": "10049",
@@ -633,17 +651,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "93",
-							"uri": "http://host.docker.internal:18084/api/courses",
-							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
-						},
-						{
-							"id": "81",
+							"id": "224",
 							"uri": "http://host.docker.internal:18084/api/courses/10",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10",
 							"method": "GET",
@@ -653,7 +661,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "91",
+							"id": "222",
 							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures",
 							"method": "GET",
@@ -663,7 +671,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "83",
+							"id": "223",
 							"uri": "http://host.docker.internal:18084/api/lectures/10",
 							"nodeName": "http:\/\/host.docker.internal:18084\/api\/lectures\/10",
 							"method": "GET",
@@ -673,10 +681,20 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "78",
-							"uri": "http://host.docker.internal:18084/health",
-							"nodeName": "http:\/\/host.docker.internal:18084\/health",
+							"id": "0",
+							"uri": "http://host.docker.internal:18084/openapi/v1.json",
+							"nodeName": "http:\/\/host.docker.internal:18084\/openapi\/v1.json",
 							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
+							"id": "227",
+							"uri": "http://host.docker.internal:18084/api/courses/10/lectures",
+							"nodeName": "http:\/\/host.docker.internal:18084\/api\/courses\/10\/lectures ()({name})",
+							"method": "POST",
 							"param": "",
 							"attack": "",
 							"evidence": "",
@@ -690,7 +708,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "17"
+					"sourceid": "19"
 				}
 			]
 		}
