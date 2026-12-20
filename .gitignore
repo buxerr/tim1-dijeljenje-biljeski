@@ -3,3 +3,8 @@
 *.db
 *.db-shm
 *.db-wal
+/node_modules/
+/artifacts/
+/coverage/
+/.dotnet-cli/
+/.nuget-packages/

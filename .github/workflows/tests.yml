@@ -1,0 +1,65 @@
+name: Test and coverage
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend tests and coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: dotnet tool restore
+      - name: Run .NET tests with profile coverage threshold
+        run: >-
+          dotnet test backend/Notes.Api.Tests/Notes.Api.Tests.csproj
+          --coverlet
+          --coverlet-output-format cobertura
+          --coverlet-threshold 80
+          --coverlet-threshold-type line,branch,method
+          --coverlet-include "[Notes.Api]Notes.Api.Profiles.*"
+          --results-directory artifacts/backend-test-results
+      - name: Check class coverage and create HTML report
+        run: |
+          $report = Get-ChildItem artifacts/backend-test-results -Recurse -Filter 'coverage.cobertura*.xml' | Select-Object -First 1 -ExpandProperty FullName
+          if (-not $report) { throw 'Cobertura report was not created.' }
+          node scripts/check-cobertura.mjs $report
+          dotnet tool run reportgenerator -- "-reports:$report" "-targetdir:artifacts/backend-coverage" "-reporttypes:Html"
+        shell: pwsh
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: backend-test-and-coverage
+          path: artifacts/
+          if-no-files-found: warn
+
+  frontend:
+    name: Frontend tests and coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run test:unit
+      - run: npm run test:integration
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: frontend-test-and-coverage
+          path: artifacts/frontend-coverage/
+          if-no-files-found: warn
