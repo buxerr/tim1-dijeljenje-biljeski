@@ -7,7 +7,9 @@
     "test:integration": "node tests/profile/run-integration.mjs",
     "test:courses:unit": "vitest run --coverage --config vitest.courses.config.js",
     "test:courses:integration": "vitest run --config vitest.courses.integration.config.js",
-    "test": "npm run test:unit && npm run test:courses:unit && npm run test:integration && npm run test:courses:integration"
+    "test:lectures:unit": "vitest run --coverage --config vitest.lectures.config.js",
+    "test:lectures:integration": "vitest run --config vitest.lectures.integration.config.js",
+    "test": "npm run test:unit && npm run test:courses:unit && npm run test:lectures:unit && npm run test:integration && npm run test:courses:integration && npm run test:lectures:integration"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "5.1.2",
