@@ -12,10 +12,10 @@ Iz korijena repozitorija:
 npm ci
 
 # Frontend: jedinični testovi s pokrivenošću (prag 80 %)
-npx vitest run --coverage --config vitest.lectures.config.js
+npm run test:lectures:unit
 
 # Frontend: integracijski test stranice Predavanja (stvarni moduli, DOM i localStorage)
-npx vitest run --config vitest.lectures.integration.config.js
+npm run test:lectures:integration
 
 # Backend: svi testovi uz pokrivenost namespacea Notes.Api.Lectures (prag 80 %)
 dotnet test --project backend/Notes.Api.Tests/Notes.Api.Tests.csproj --coverlet --coverlet-output-format cobertura --coverlet-threshold 80 --coverlet-threshold-type line,branch,method --coverlet-include "[Notes.Api]Notes.Api.Lectures.*" --results-directory artifacts/backend-test-results/lectures
@@ -27,7 +27,7 @@ node scripts/check-cobertura.mjs $report
 
 Na .NET SDK-u 10.0.1xx s Microsoft Testing Platformom (`global.json`) putanja projekta zadaje se s `--project`. Bez te zastavice `dotnet test` javlja `Specifying a project for 'dotnet test' should be via '--project'`.
 
-Frontend konfiguracije su zasebne (`vitest.lectures.config.js` i `vitest.lectures.integration.config.js`), pa se ne sukobljavaju sa zajedničkim `vitest.config.js`. `package.json` nije mijenjan, pa se testovi pokreću preko `npx vitest`. HTML izvještaj frontenda nastaje u `artifacts/frontend-coverage-lectures`.
+Frontend konfiguracije su zasebne (`vitest.lectures.config.js` i `vitest.lectures.integration.config.js`), pa se ne sukobljavaju sa zajedničkim `vitest.config.js`. HTML izvještaj frontenda nastaje u `artifacts/frontend-coverage-lectures`.
 
 ## Backend (`backend/Notes.Api.Tests`, xUnit v3)
 
