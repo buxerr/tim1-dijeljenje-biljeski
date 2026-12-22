@@ -6,7 +6,7 @@ export default defineConfig({
     include: ['tests/profile/unit/**/*.test.js'],
     coverage: {
       provider: 'v8',
-      include: ['profile-controller.js', 'profile-repository.js', 'profile-validation.js', 'profile-view.js'],
+      include: ['app.js', 'profile-controller.js', 'profile-repository.js', 'profile-validation.js', 'profile-view.js'],
       reporter: ['text', 'html', 'lcov'],
       reportsDirectory: 'artifacts/frontend-coverage',
       perFile: true,

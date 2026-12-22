@@ -9,6 +9,7 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       include: [
+        'courses.js',
         'course-id.js',
         'course-repository.js',
         'course-validation.js',
