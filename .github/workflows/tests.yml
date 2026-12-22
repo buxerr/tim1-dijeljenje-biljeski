@@ -22,14 +22,14 @@ jobs:
         with:
           node-version: 24
       - run: dotnet tool restore
-      - name: Run .NET tests with profile coverage threshold
+      - name: Run .NET tests with profile and course coverage thresholds
         run: >-
           dotnet test backend/Notes.Api.Tests/Notes.Api.Tests.csproj
           --coverlet
           --coverlet-output-format cobertura
           --coverlet-threshold 80
           --coverlet-threshold-type line,branch,method
-          --coverlet-include "[Notes.Api]Notes.Api.Profiles.*"
+          --coverlet-include "[Notes.Api]Notes.Api.Profiles.*,[Notes.Api]Notes.Api.Courses.*"
           --results-directory artifacts/backend-test-results
       - name: Check class coverage and create HTML report
         run: |
@@ -56,10 +56,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run test:unit
+      - run: npm run test:courses:unit
       - run: npm run test:integration
+      - run: npm run test:courses:integration
       - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: frontend-test-and-coverage
-          path: artifacts/frontend-coverage/
+          path: artifacts/
           if-no-files-found: warn

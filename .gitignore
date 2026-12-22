@@ -5,6 +5,7 @@
 *.db-wal
 /node_modules/
 /artifacts/
+/TestResults/
 /coverage/
 /.dotnet-cli/
 /.nuget-packages/

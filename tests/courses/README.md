@@ -10,20 +10,20 @@ Iz korijena repozitorija:
 npm ci
 
 # Frontend: jedinični testovi s pokrivenošću (prag 80 %)
-npx vitest run --coverage --config vitest.courses.config.js
+npm run test:courses:unit
 
 # Frontend: integracijski test stranice Predmeti
-npx vitest run --config vitest.courses.integration.config.js
+npm run test:courses:integration
 
-# Backend: svi testovi s pokrivenošću namespacea Notes.Api.Courses (prag 80 %)
-dotnet test backend/Notes.Api.Tests/Notes.Api.Tests.csproj --coverlet --coverlet-output-format cobertura --coverlet-threshold 80 --coverlet-threshold-type line,branch,method --coverlet-include "[Notes.Api]Notes.Api.Courses.*"
+# Backend: svi testovi uz pokrivenost namespacea Notes.Api.Courses (prag 80 %)
+dotnet test backend/Notes.Api.Tests/Notes.Api.Tests.csproj --coverlet --coverlet-output-format cobertura --coverlet-threshold 80 --coverlet-threshold-type line,branch,method --coverlet-include "[Notes.Api]Notes.Api.Courses.*" --results-directory artifacts/backend-test-results/courses
 
 # Backend: postoci za klase, metode, linije i grananja
-$report = Get-ChildItem backend/Notes.Api.Tests -Recurse -Filter 'coverage.cobertura*.xml' | Sort-Object LastWriteTime | Select-Object -Last 1 -ExpandProperty FullName
+$report = Get-ChildItem artifacts/backend-test-results/courses -Recurse -Filter 'coverage.cobertura*.xml' | Sort-Object LastWriteTime | Select-Object -Last 1 -ExpandProperty FullName
 node scripts/check-cobertura.mjs $report
 ```
 
-Frontend konfiguracije su zasebne (`vitest.courses.config.js`, `vitest.courses.integration.config.js`), pa ne mijenjaju zajednički `vitest.config.js`. HTML izvještaj frontenda nastaje u `artifacts/frontend-coverage-courses`.
+Frontend konfiguracije su zasebne (`vitest.courses.config.js`, `vitest.courses.integration.config.js`), pa ne mijenjaju zajednički `vitest.config.js`. Pokretanje je dostupno kroz npm skripte iz `package.json`. HTML izvještaj frontenda nastaje u `artifacts/frontend-coverage-courses`.
 
 ## Backend (`backend/Notes.Api.Tests`, xUnit v3)
 
